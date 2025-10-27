@@ -1,0 +1,3 @@
+Type the following commads in your terminal (CMD for windows, terminal for linux/mac) to install the requirements for this program:
+pip install PyQt5
+pip install requests
